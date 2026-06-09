@@ -1,0 +1,69 @@
+:root{
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --accent:#0b5fff;
+  --muted:#6b7280;
+  --radius:12px;
+  --maxw:960px;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+*{box-sizing:border-box}
+body{margin:0;background:#eef2ff;color:#111827;line-height:1.7;font-size:16px}
+.reveal{opacity:1 !important;transform:none !important}
+html{scroll-behavior:smooth}
+.container{max-width:var(--maxw);margin:0 auto;padding:32px 24px}
+.site-header{background:#ffffff;border-bottom:1px solid rgba(15,23,42,0.08);position:sticky;top:0;backdrop-filter:blur(8px);z-index:40}
+.site-header .container{display:flex;flex-direction:column;gap:16px}
+.header-inner{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.eyebrow{font-size:.92rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#2563eb;margin:0}
+.name{margin:0;font-size:1.95rem;letter-spacing:-.04em}
+.nav{display:flex;flex-wrap:wrap;gap:18px;margin-top:8px}
+.nav a{text-decoration:none;color:#2563eb;font-weight:600;transition:color .2s ease}
+.nav a:hover{color:#1d4ed8}
+.nav a.active{color:#1d4ed8;border-bottom:2px solid rgba(37,99,235,0.2);padding-bottom:2px}
+.header-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#2563eb;color:white;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-1px);box-shadow:0 14px 30px rgba(37,99,235,0.12)}
+.btn-secondary{background:#f8fafc;color:#111827;border:1px solid rgba(15,23,42,0.08)}
+.btn-secondary:hover{background:#eef2ff}
+.card{background:var(--card);border-radius:var(--radius);padding:32px;margin:30px 0;box-shadow:0 18px 45px rgba(15,23,42,0.08)}
+.card-highlight{background:#ffffff;border:1px solid rgba(37,99,235,0.12);padding:36px;}
+.hero{display:grid;gap:24px}
+.hero-copy{max-width:640px}
+.hero-copy h2{margin-top:14px;font-size:2.6rem;line-height:1.05;color:#111827}
+.hero-text{margin:20px 0 0;color:#475569;max-width:700px;font-size:1.05rem}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+.hero-details{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:18px}
+.hero-card{background:#f8fbff;border:1px solid rgba(37,99,235,0.12);border-radius:14px;padding:20px}
+.hero-card strong{display:block;font-size:.95rem;color:#1d4ed8;margin-bottom:10px}
+.hero-card p{margin:0;color:#475569;line-height:1.6}
+.projects-grid{display:grid;grid-template-columns:1fr;gap:22px;align-items:start}
+.proj-snap{width:100%;height:180px;object-fit:cover;border-radius:12px;margin-bottom:16px;border:1px solid #e2e8f0}
+.project{padding:24px;border-radius:18px;border:1px solid rgba(148,163,184,0.18);transition:transform .22s ease,box-shadow .22s ease;background:#ffffff}
+.project:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(15,23,42,0.12)}
+.tech{color:#64748b;font-size:.95rem;margin-top:12px}
+.skills-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;list-style:none;padding:0;margin:20px 0 0}
+.skills-list li{background:#eef2ff;color:#1e3a8a;padding:14px 16px;border-radius:999px;font-weight:700;text-align:center}
+.contact-list{list-style:none;padding:0;margin:18px 0 0;color:#475569}
+.contact-list li{margin-bottom:10px}
+.site-footer{padding:24px 0;text-align:center;color:#64748b;border-top:1px solid rgba(15,23,42,0.08);margin-top:10px}
+
+@media(min-width:700px){
+  .site-header .container{flex-direction:column;align-items:stretch}
+  .header-inner{flex-direction:row}
+  .hero{grid-template-columns:1fr 330px}
+  .projects-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+/* Initial hidden state for reveal animation */
+.card, .project{opacity:0;transform:translateY(8px)}
+
+/* Modal */
+.modal{position:fixed;inset:0;background:rgba(5,10,20,0.6);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .18s ease}
+.modal.open{opacity:1;pointer-events:auto}
+.modal-inner{max-width:900px;width:94%;background:white;border-radius:12px;padding:18px;box-shadow:0 18px 60px rgba(2,6,23,0.4);position:relative}
+.modal-inner img{width:100%;height:auto;border-radius:8px}
+.modal-close{position:absolute;right:20px;top:20px;background:transparent;border:0;font-size:26px;color:#0f1724}
+
+/* Simple focus styles for accessibility */
+a:focus{outline:3px solid #cfe0ff;outline-offset:3px}

@@ -1,0 +1,119 @@
+initial commit
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Vinayak S Nair — Front End Developer</title>
+    <meta name="description" content="Portfolio of Vinayak S Nair — Front End Developer. Python, Java, C, HTML, CSS, PHP. Projects, resume and contact." />
+    <meta property="og:title" content="Vinayak S Nair — Front End Developer" />
+    <meta property="og:description" content="Attentive and analytical front end developer. View projects, resume and contact." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230b5fff'/%3E%3Ctext x='50' y='58' font-size='48' text-anchor='middle' fill='white' font-family='Arial'%3EV%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div>
+          <p class="eyebrow">Front End Developer</p>
+          <h1 class="name">Vinayak S Nair</h1>
+        </div>
+        <div class="header-actions">
+          <nav class="nav" aria-label="Primary">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <div class="header-cta"><a class="btn" href="resume.md" download>Download Resume</a> <a id="resume-print-link" class="btn btn-secondary" href="#">Print Resume</a></div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero card-highlight">
+        <div class="hero-copy">
+          <p class="eyebrow">Professional Portfolio</p>
+          <h2>Building clean, responsive digital experiences.</h2>
+          <p class="hero-text">I design and deliver front-end solutions that are maintainable, user-friendly, and aligned with business goals. My work combines strong analysis with practical development across Python, Java, C, HTML, CSS and PHP.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#contact">Get in touch</a>
+            <a class="btn btn-secondary" href="resume.md" download>Download CV</a>
+          </div>
+        </div>
+        <div class="hero-details">
+          <div class="hero-card">
+            <strong>Strength</strong>
+            <p>Listening, observing, and translating requirements into clean code.</p>
+          </div>
+          <div class="hero-card">
+            <strong>Focus</strong>
+            <p>Responsive interfaces, efficient algorithms, and quality-driven delivery.</p>
+          </div>
+          <div class="hero-card">
+            <strong>Tools</strong>
+            <p>Python, Java, C, HTML/CSS, PHP.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="card">
+        <h2>About</h2>
+        <p>I listen, observe and analyze to build clear, usable interfaces. I code across Python, Java, C, HTML, CSS and PHP, and enjoy solving problems with thoughtful, maintainable code.</p>
+      </section>
+
+      <section id="projects" class="card">
+        <h2>Highlighted Projects</h2>
+        <div class="projects-grid">
+          <article class="project">
+            <img src="assets/screenshots/calculator.svg" alt="Calculator screenshot" class="proj-snap">
+            <h3>Basic Calculator</h3>
+            <p>A command-line calculator written in C, showcasing clean control flow, input validation and numeric operations.</p>
+            <p class="tech">Tech: C</p>
+            <p><a href="projects/basic-calculator/calculator.c" download>Download source</a> · <a href="https://github.com/its-vinaek" target="_blank" rel="noopener">View on GitHub</a></p>
+          </article>
+
+          <article class="project">
+            <img src="assets/screenshots/portfolio.svg" alt="Portfolio screenshot" class="proj-snap">
+            <h3>Interactive Portfolio</h3>
+            <p>This portfolio demonstrates modern layout, professional styling and strong front-end fundamentals.</p>
+            <p class="tech">Tech: HTML, CSS, JavaScript</p>
+            <p><a href="index.html">View live</a> · <a href="https://github.com/its-vinaek" target="_blank" rel="noopener">Source</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="card">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+          <li>Python</li>
+          <li>Java</li>
+          <li>C</li>
+          <li>HTML & CSS</li>
+          <li>PHP</li>
+        </ul>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Contact</h2>
+        <p>I’m available for freelance work, collaboration, and contract opportunities.</p>
+        <ul class="contact-list">
+          <li><strong>Email</strong>: <a href="mailto:vinayaksnair44@gmail.com">vinayaksnair44@gmail.com</a></li>
+          <li><strong>LinkedIn</strong>: <a href="https://www.linkedin.com/in/vinayak-s-nair-0p" target="_blank" rel="noopener">vinayak-s-nair</a></li>
+          <li><strong>GitHub</strong>: <a href="https://github.com/its-vinaek" target="_blank" rel="noopener">its-vinaek</a></li>
+        </ul>
+        <p><a class="btn btn-secondary" href="resume.html">View printable resume</a></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> Vinayak S Nair</div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
